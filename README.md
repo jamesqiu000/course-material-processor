@@ -1,7 +1,7 @@
 # Course Material Processor 📚
 
 **A powerful, autonomous Agent skill for automatically processing, solving, and typesetting academic course materials.**  
-**一款强大的自动化 Agent 技能，用于全自动解析、解答和排版学术课程资料。**
+**一款自动化 Agent 技能，用于全自动解析、解答和排版学术课程资料。**
 
 ---
 
@@ -46,8 +46,8 @@ It automatically scans directories, dispatches highly-configured Subagents to ge
 In any new conversation, simply invoke the skill with a natural language prompt like:
 在任何对话框中，只需用自然语言向 Agent 下达类似如下的指令即可触发：
 
-> "帮我调用 `course-material-processor` 这个技能，处理 `d:\桌面\流体\期末总复习` 这个文件夹里的所有课件和作业，并输出最终的 PDF 讲义。"
-> *(Please run the `course-material-processor` skill on the directory `d:\桌面\流体\期末总复习` and output the final PDF document.)*
+> "帮我调用 `course-material-processor` 这个技能，处理 `d:\流体\期末总复习` 这个文件夹里的所有课件和作业，并输出最终的 PDF 讲义。"
+> *(Please run the `course-material-processor` skill on the directory `d:\流体\期末总复习` and output the final PDF document.)*
 
 The Agent will read the `SKILL.md` instructions and orchestrate the entire workflow autonomously.
 (随后 Agent 会自动读取核心指令，自主完成所有繁杂的工作流。)
